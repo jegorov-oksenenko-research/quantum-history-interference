@@ -35,7 +35,7 @@ Further instructions are available in [START.md](START.md).
 
 ## Author contributions
 
-**Aleksandr Egorov:** theoretical formulation, analytical treatment of phase-controlled interference, and physical interpretation.
+**Aleksandr Jegorov:** theoretical formulation, analytical treatment of phase-controlled interference, and physical interpretation.
 
 **Elina Oksenenko:** computational study, analysis of model parameters and decoherence, and presentation of numerical results.
 
