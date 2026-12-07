@@ -1,0 +1,11 @@
+Source research manuscript:
+«Влияние альтернативных квантовых историй на вероятности последовательных спиновых переходов в двухчастичной системе»
+Research manuscript dated 22 November 2026; unpublished at repository preparation time.
+
+This repository contains numerical research code and explanatory documentation.
+The manuscript document itself is deliberately not included.
+
+No open-source license has been granted by this repository package. The authors
+should decide on code licensing and publication permissions before making the
+repository public. Attribution and authorship should be checked and finalized
+by the actual contributors.
