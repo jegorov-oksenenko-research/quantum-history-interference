@@ -121,7 +121,7 @@ L = sqrt(gamma/2) (|a><a| - |b><b|)
 
 For `g = 0`, this gives decay `rho_ab(t) = rho_ab(0)*exp(-gamma*t)`. The program distinguishes operational phase contrast under noise from the closed-system decoherence functional defined above. No relaxation, preparation errors, or hardware-specific calibration is assumed.
 
-## Repository structure
+## Structure
 
 ```text
 quantum_histories/
@@ -134,11 +134,6 @@ reference_results/       # checked independent benchmark outputs
 tests/
   test_reference.py      # tests independent of QuTiP
   test_qutip_model.py    # QuTiP physics and cross-backend checks
-docs/
-  START_RU.md            # Russian setup / GitHub instructions
-  SCIENTIFIC_SCOPE.md    # interpretations, limitations, research agenda
-.github/workflows/
-  tests.yml              # CI on Python 3.11 and 3.12
 run.py                   # main experiment entry point
 requirements.txt
 ```
@@ -161,7 +156,7 @@ requirements.txt
 
 Corresponding source: *«Влияние альтернативных квантовых историй на вероятности последовательных спиновых переходов в двухчастичной системе»*, research manuscript dated **22 November 2026**. The article itself is **not included** to avoid uploading an unpublished draft unintentionally. Publication details and author contributions should be added only after confirmation by the authors.
 
-No open-source license has been selected. If you decide to grant reuse rights, choose a license deliberately before publishing the repository.
+
 
 ## References
 
