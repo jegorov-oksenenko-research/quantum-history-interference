@@ -2,7 +2,7 @@
 
 **Effect of interference between alternative quantum histories on spin-transition probabilities in a two-particle system**
 
-Aleksandr Egorov, Elina Oksenenko  
+Aleksandr Jegorov, Elina Oksenenko  
 Russian State Hydrometeorological University, St. Petersburg, Russia
 
 ## About the research
